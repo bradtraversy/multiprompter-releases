@@ -6,12 +6,12 @@ This repo hosts release binaries only. Multiprompter is a commercial product and
 
 ## Install
 
-**Direct download**: grab the [latest Multiprompter.dmg](https://github.com/bradtraversy/multiprompter-releases/releases/latest/download/Multiprompter.dmg), open it, and drag Multiprompter into Applications.
+**Direct download**: grab the [latest Multiprompter.dmg](https://github.com/multiprompter/releases/releases/latest/download/Multiprompter.dmg), open it, and drag Multiprompter into Applications.
 
 **Homebrew**:
 
 ```sh
-brew install --cask bradtraversy/tap/multiprompter
+brew install --cask multiprompter/tap/multiprompter
 ```
 
 Requires macOS 15.6 or later. Every build is Developer ID signed and notarized by Apple.
